@@ -11,6 +11,15 @@ It is a deliberately small, auditable starter:
 
 > SAP and SAP Business One are trademarks or registered trademarks of SAP SE in Germany and other countries. This project is independent and is not affiliated with, sponsored by or endorsed by SAP SE.
 
+## Try it on Glama
+
+[![sap-b1-mcp MCP server](https://glama.ai/mcp/servers/kodenova/sap-b1-mcp/badges/score.svg)](https://glama.ai/mcp/servers/kodenova/sap-b1-mcp)
+
+This server is listed on [Glama](https://glama.ai/mcp/servers/kodenova/sap-b1-mcp). There you can:
+
+- browse the server's tools and check its quality score
+- test the server online using [MCP Inspector](https://glama.ai/mcp/inspector)
+
 ## Tools
 
 | Tool | What it returns | Key inputs | Row limit |
