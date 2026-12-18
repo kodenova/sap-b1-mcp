@@ -1,5 +1,7 @@
 # sap-b1-mcp: read-only SAP Business One MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-kodenova-sap-b1-mcp-65d3fd93/badge.svg)](https://www.tensorblock.co/mcp/servers/github-kodenova-sap-b1-mcp-65d3fd93)
+
 An open-source [Model Context Protocol](https://modelcontextprotocol.io) server that lets AI assistants (Claude, ChatGPT via a bridge, Cursor, VS Code and other MCP clients) **read** data from one SAP Business One company through the **Service Layer** REST API.
 
 It is a deliberately small, auditable starter:
